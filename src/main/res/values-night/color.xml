@@ -1,0 +1,10 @@
+<!-- values-night/colors.xml -->
+<resources>
+    <color name="background">#FF0B1736</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+    <color name="card_bg">#FF1B2A4A</color>
+    <color name="accent">#FF4FC3F7</color>
+    <color name="status_bar">#FF0B1736</color>
+    <!-- Цвета планет оставляем такими же, они хорошо смотрятся в обеих темах -->
+</resources>

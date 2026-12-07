@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Справочник планет</string>
+    <string name="title_choose_planet">Выберите планету</string>
+    <string name="btn_info_desc">Информация об авторе</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_theme">Сменить тему</string>
+
+    <!-- Планеты -->
+    <string name="planet_mercury">Меркурий</string>
+    <string name="planet_venus">Венера</string>
+    <string name="planet_earth">Земля</string>
+    <string name="planet_mars">Марс</string>
+    <string name="planet_jupiter">Юпитер</string>
+    <string name="planet_saturn">Сатурн</string>
+    <string name="planet_uranus">Уран</string>
+    <string name="planet_neptune">Нептун</string>
+
+    <!-- Факты -->
+    <string name="fact_uranus">• Лежит на боку: наклон оси 98°.\n• Самая холодная атмосфера — до −224 °C.\n• Год длится 84 земных года.</string>
+    <string name="fact_neptune">• Самый сильный ветер — до 2100 км/ч.\n• Открыт «на кончике пера» математиками.\n• Год длится 165 земных лет.</string>
+    <string name="fact_mercury">• Год длится 88 суток, а день — 176.\n• Самая быстрая планета.\n• Ядро занимает 85% радиуса.</string>
+    <string name="fact_venus">• День длиннее года, а Солнце встаёт на западе.\n• Самая горячая планета — 475 °C.\n• Давление в 92 раза выше земного.</string>
+    <string name="fact_earth">• Единственная известная планета с жизнью.\n• 71% поверхности — вода.\n• Магнитное поле защищает от солнечного ветра.</string>
+    <string name="fact_mars">• Дом вулкана Олимп высотой 21 км.\n• Закаты здесь голубые из-за пыли.\n• Красный цвет даёт оксид железа.</string>
+    <string name="fact_jupiter">• Вмещает 1300 Земель.\n• Большое красное пятно — шторм на 350 лет.\n• Самый короткий день — 9ч 56м.</string>
+    <string name="fact_saturn">• Кольца изо льда шириной 280 000 км.\n• Плотность меньше воды.\n• 146 спутников.</string>
+
+    <string name="status_selected">Выбрана: %1$s</string>
+    <string name="author_info">Индивидуальный проект на тему «Справочник планет Солнечной системы» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовила: студентка Джумаева Замира группы 402ИС-23.\n\nРуководитель проекта: Кусков Ф.В.</string>
+</resources>
